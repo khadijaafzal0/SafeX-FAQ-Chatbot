@@ -117,7 +117,7 @@ Columns include:
 ## 📈 Future Improvements
 
 - Add multilingual support.
-- Use Sentence Transformers instead of TF-IDF.
+- Future versions will include semantic search using Sentence Transformers and vector embeddings.
 - Connect the chatbot to the official SafeX website.
 - Add voice input and speech output.
 - Deploy the chatbot online.
